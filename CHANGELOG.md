@@ -28,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - NL tags for Dataset.isVersionOf
+- Literal to diagram
 
 ## 2025-01-06
  - Added definition to attribute vereiststroom of Meter
